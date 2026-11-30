@@ -1,6 +1,6 @@
 # CayosKitchen
 
-CayosKitchen is a Unity 6 kitchen-chaos-style cooking game prototype. Players navigate a kitchen, pick up and place ingredients, use preparation counters, cook and burn food, fulfill recipes, and score points in a timed multiplayer-friendly game loop.
+CayosKitchen is a Unity 6 kitchen-chaos-style cooking game prototype. Players navigate a kitchen, pick up and place ingredients, use preparation counters, cook and burn food, fulfill recipes, and score points in a timed game loop.
 
 ## Features
 
