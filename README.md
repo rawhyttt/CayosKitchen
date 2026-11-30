@@ -19,13 +19,7 @@ CayosKitchen is a Unity 6 kitchen-chaos-style cooking game prototype. Players na
 - Unity `6000.6.9f1`
 - C#
 - Universal Render Pipeline
-- Unity Input System
-- Unity Cinemachine
-- TextMesh Pro
-- Unity Multiplayer Center
-- Unity AI Navigation
-- Unity Test Framework
-- Unity Visual Scripting
+
 
 ## Getting Started
 
